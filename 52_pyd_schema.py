@@ -6,6 +6,8 @@ class Sentiment(BaseModel):
     confidence: float = Field(ge=0, le=1)
 
 schema = Sentiment.model_json_schema()
+print(schema)
 print(schema["required"])
-print(schema["properties"]["label"])
-print(schema["properties"]["confidence"])
+print(schema["properties"])
+# print(schema["properties"]["label"])
+# print(schema["properties"]["confidence"])

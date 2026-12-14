@@ -11,5 +11,11 @@ class Document(BaseModel):
             raise ValueError("title is empty")
         return v.title()
 
-print(Document(title="   typed python  "))
-Document(title="   ")
+ss= Document(title="   typed python  ")
+# ss2 = Document(title="   ")
+
+ss2  = Document(title="ITI")
+# ss2.title = "                   "
+ss2.title=ss2.clean_title("   iti ai   ")
+
+ss2.title=  ss2.clean_title("                       ")

@@ -8,5 +8,11 @@ class Run:
 
 runs = [Run(val_loss=0.41, name="a"), Run(val_loss=0.37, name="b")]
 print(min(runs))
-Run(0.5, "c")
-runs[0].lr = 0.1
+# rr = Run(0.5, "c")
+rr = Run(val_loss=0.5, name="c")
+# runs[0].lr = 0.1
+
+ss = Run(name="df", val_loss=5454)
+
+print(runs[0])
+# runs[0].lr = 0.1

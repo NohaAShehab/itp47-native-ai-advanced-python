@@ -7,6 +7,9 @@ class Message(BaseModel):
     tokens: int
 
 m = Message(role="user", content="Hi", tokens=3)
-Message(role="user", content="Hi", tokens="3")            # strict
-Message(role="user", content="Hi", tokens=3, temprature=1) # extra
+# m2 =Message(role="user", content="Hi", tokens=3, temprature=1) # extra
+# print(m2.__dict__)
+
+# m2= Message(role="user", content="Hi", tokens="3")            # strict
+# Message(role="user", content="Hi", tokens=3, temprature=1) # extra
 m.tokens = 4                                                # frozen

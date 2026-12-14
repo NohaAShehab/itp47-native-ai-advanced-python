@@ -60,32 +60,83 @@ class Student:
 
 ###### protocol
 
-class Car:
-    def move(self, speed : int):
-        print(f"Car is moving at speed {speed}")
+# class Car:
+#     def move(self, speed : int):
+#         print(f"Car is moving at speed {speed}")
+#
+#
+# class Animal:
+#     def move(self, speed : int):
+#         print(f"Animal is moving at speed {speed}")
+#
+#
+#
+# def test_moving(items: []):
+#     for item in items:
+#         try:
+#             item.move(10)
+#         except Exception as e:
+#             print(f"Moving is not supported {item}")
+#
+#
+#
+#
+#
+# c =  Car()
+# a = Animal()
+#
+# test_moving([a, c, 10, "iti"])
 
 
-class Animal:
-    def move(self, speed : int):
-        print(f"Animal is moving at speed {speed}")
+#######
+# class Car:
+#     __slots__ = ["model", "year", "color"]
+#
+#     def __str__(self) -> str:
+#         return f"{self.model} {self.year} {self.color}"
+#
+#
+#
+#
+# myc = Car()
+#
+# myc.color = "blue"
+# myc.year = 2020
+# myc.model = "BMW"
+#
+# print(myc)
+#
 
 
 
-def test_moving(items: []):
-    for item in items:
-        try:
-            item.move(10)
-        except Exception as e:
-            print(f"Moving is not supported {item}")
+
+class HomeWork:
+    def __init__(self, details):
+        self.details = details
+
+    # when you implement __eq__ --> object is not hashable
+    def __eq__(self, other: HomeWork):
+        if isinstance(other, HomeWork):
+            if self.details == other.details:
+                return True
+        return False
+
+    def __hash__(self) -> int:
+        # any content added here
+        return 110
 
 
+h = HomeWork("solving lab01")
+m = h
+print(m==h)
+
+t = HomeWork("solving lab01")
+
+print(t==h )
+
+mys = {t, h }
 
 
-
-c =  Car()
-a = Animal()
-
-test_moving([a, c, 10, "iti"])
 
 
 

@@ -11,5 +11,5 @@ class ChunkConfig(BaseModel):
             raise ValueError("overlap must be smaller than size")
         return self
 
-print(ChunkConfig(size=200, overlap=50))
-ChunkConfig(size=100, overlap=100)
+c1 = ChunkConfig(size=200, overlap=50)
+c2 = ChunkConfig(size=100, overlap=100)
