@@ -1,0 +1,6 @@
+Retrieval first, then generation.
+
+Chunk long documents before embedding.
+# a comment line
+Embeddings turn text into vectors.
+Vectors live in a vector database.

@@ -1,0 +1,10 @@
+import sys
+tokens = ("the", "model", "learns")
+it = iter(tokens)
+print(sys.getsizeof(it))
+print(sys.getsizeof(tokens))
+print(type(it))
+print(next(it))
+print(next(it))
+print(next(it))
+# print(next(it))
