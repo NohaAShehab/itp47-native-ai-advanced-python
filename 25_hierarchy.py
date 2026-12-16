@@ -15,4 +15,5 @@ except DocpipeError as e:                  # catches every docpipe error
     print(type(e).__name__, "|", e)
     if isinstance(e, LoadError):
         print("line", e.line)
+
 print([c.__name__ for c in LoadError.__mro__])

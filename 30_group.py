@@ -6,10 +6,14 @@ def validate_all(records: list[dict[str, str]]) -> None:
         elif not r["text"].strip():
             errors.append(ValueError(f"record {i}: blank text"))
     if errors:
+        # print(errors)
         raise ExceptionGroup("invalid records", errors)
 
 try:
     validate_all([{"text": "ok"}, {}, {"text": " "}, {}])
+# except* Exception as g :
+#     print([e.args[0] for e in g.exceptions])
+#
 except* KeyError as g:
     print("missing:", [e.args[0] for e in g.exceptions])
 except* ValueError as g:
